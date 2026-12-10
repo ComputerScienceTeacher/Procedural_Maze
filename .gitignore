@@ -1,0 +1,8 @@
+# Compiled output
+a.out
+*.o
+*.obj
+*.exe
+*.out
+# Build directories
+build/
